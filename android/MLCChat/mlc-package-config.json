@@ -1,0 +1,18 @@
+{
+  "device": "android",
+  "model_list": [
+    {
+      "model": "HF://mlc-ai/Qwen3-0.6B-q0f16-MLC",
+      "model_id": "Qwen3-0.6B-q0f16-MLC",
+      "model_url": "assets://Qwen3-0.6B-q0f16-MLC",
+      "model_lib": "qwen3_q0f16_e709b04052d95e24b38d40e4259e1f14",
+      "estimated_vram_bytes": 6000000000,
+      "bundle_weight": true,
+      "overrides": {
+        "prefill_chunk_size": 128,
+        "context_window_size": 2048
+      }
+    }
+  ]
+}
+
