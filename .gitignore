@@ -20,4 +20,5 @@ google-services.json
 venv
 
 android/MLCChat/dist/
+*.soandroid/MLCChat/dist/
 *.so
